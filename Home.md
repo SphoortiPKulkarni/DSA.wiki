@@ -1,8 +1,8 @@
 ### 1. To find the longest line from a given set of lines
 ### [Prog1.txt](https://github.com/SphoortiPKulkarni/DSA/files/11585233/Prog1.txt)
-### 2. To find the pattern matching word and print the entire line from a given set of lines
+### 2. To find the pattern matching word and print that entire line from a given set of lines
 ### [Prog2.txt](https://github.com/SphoortiPKulkarni/DSA/files/11585237/Prog2.txt)
-### 3. To replace a word with another word from a given set of lines
+### 3. To replace a word with another word in a given set of lines
 ### [Prog3.txt](https://github.com/SphoortiPKulkarni/DSA/files/11585248/Prog3.txt)
 ### 4. To perform matrix multiplication using pointers
 ### [Prog4.txt](https://github.com/SphoortiPKulkarni/DSA/files/11585249/Prog4.txt)
